@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>contact</title>
+  </head>
+  <body>
+    <header>
+      <h1>contact</h1>
+    </header>
+    <nav>
+      <ul>
+        <li><a href="../index.html">Accueil</a></li>
+        <li><a href="parcours.html">Parcours</a></li>
+        <li><a href="competences.html">Compétences</a></li>
+        <li><a href="experiences.html">Expériences & Evenement</a></li>
+        <li><a href="passion.html">Passion</a></li>
+        <li><a href="quiz.html">Quiz</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <main>
+      
+      <form action="mailto:sirinecharfi2017@gmail.com">
+        <fieldset>
+            <legend>Me contacter</legend>
+          <table>
+            <tr>
+              <td><label for="nom">Nom :</label></td>
+              <td><input type="text" id="nom" name="nom" required /></td>
+            </tr>
+            <tr>
+                <td><label for="email">Email :</label></td>
+                <td><input type="email" id="email" name="email" required /></td>
+            </tr>
+            <tr>
+                <td><label for="sujet">Sujet :</label></td>
+                <td><input type="text" id="sujet" name="sujet" /></td>
+            </tr>
+
+            <td><label for="message">Message :</label></td>
+            <td><textarea id="message" name="message" rows="5" required></textarea></td></tr>
+            </table>
+
+            <input type="submit" value="Envoyer" />
+            <input type="reset" value="Annuler" />
+          
+        </fieldset>
+      </form>
+    </main>
+    <footer>
+      <p> 2026 - Mon site personnel</p>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="Quiz.js"></script>
+    <title>Quizz</title>
+  </head>
+
+  <body>
+    <header>
+      <h1>Quizz : Programmation Web</h1>
+      <p>Répondez aux questions puis cliquez sur Valider</p>
+    </header>
+
+    <nav>
+      <ul>
+        <li><a href="../index.html">Accueil</a></li>
+        <li><a href="parcours.html">Parcours</a></li>
+        <li><a href="competences.html">Compétences</a></li>
+        <li><a href="experiences.html">Expériences</a></li>
+        <li><a href="evenements.html">Événements</a></li>
+        <li><a href="matieres.html">Matières</a></li>
+        <li><a href="passions.html">Passions</a></li>
+        <li><a href="quizz.html">Quizz</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+
+    <main>
+      <section>
+        <form id="quizForm">
+          <fieldset class="quiz-fieldset">
+            <legend>Quizz Web</legend>
+            <p>1. cycle préparatoire :</p>
+            <input type="radio" name="q1" value="existe dans IIT" /> existe dans
+            IIT<br />
+            <input type="radio" name="q1" value="n'existe pas dans IIT" />
+            n'existe pas dans IIT<br />
+            <p>2. les annimaux dans l'IIT :</p>
+            <input type="radio" name="q2" value="chien" /> chien <br />
+            <input type="radio" name="q2" value="chat" /> chat <br />
+            <p>3. le directeur de l'IIT :</p>
+            <input type="radio" name="q3" value="Dr. Issam Ksentini" /> Dr.
+            Issam Ksentini<br />
+            <input type="radio" name="q3" value="Dr. Said Taktak" /> Dr. Said
+            Taktak<br />
+            <p>4. Amel Trabelsi:</p>
+            <input type="radio" name="q4" value="Enseignante chez l'IIT" />
+            Enseignante chez l'IIT<br />
+            <input
+              type="radio"
+              name="q4"
+              value="Responsable département informatique"
+            />
+            Responsable département informatique<br />
+            <p>5. combient existe de l'IIT a sfax ?</p>
+            <input type="radio" name="q5" value="2" /> 2<br />
+            <input type="radio" name="q5" value="1" /> 1<br />
+            <p>6. on quelle année l'IIT a été inauguré?</p>
+            <input type="radio" name="q6" value="23 Août 2012" /> 23 Août
+            2012<br />
+            <input type="radio" name="q6" value="24 Août 2012" /> 24 Août
+            2012<br />
+            <p>7. Le directeur générale de l'IIT:</p>
+            <input type="radio" name="q7" value="Dr. Chafik Abid" /> Dr. Chafik
+            Abid<br />
+            <input type="radio" name="q7" value="Dr. Issam Ksentini" /> Dr.
+            Issam Ksentini<br />
+            <p>8. le numérau fixe de l'IIT ?</p>
+            <input type="radio" name="q8" value="(+216) 74 46 50 22" /> (+216)
+            74 46 50 22
+            <br />
+            <input type="radio" name="q8" value="(+216) 74 46 50 20" /> (+216)
+            74 46 50 20
+            <br />
+            <p>9. club securinet existe dans l'IIT :</p>
+            <input type="radio" name="q9" value="non" /> non<br />
+            <input type="radio" name="q9" value="oui" /> oui<br />
+            <p>10. aux existe le bureau financier à l'IIT ?</p>
+            <input type="radio" name="q10" value="1ére étage" /> 1ére étage<br />
+            <input type="radio" name="q10" value="4éme étage" /> 4éme étage<br />
+
+            <br />
+            <button type="button" onclick="corriger()">Valider</button>
+          </fieldset>
+        </form>
+
+        <div id="resultat" class="result-box"></div>
+      </section>
+    </main>
+
+    <footer>
+      <p>2026 - Mon site personnel</p>
+    </footer>
+  </body>
+</html>
